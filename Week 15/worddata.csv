@@ -1,0 +1,11 @@
+word,"word, length",long,sort,first_letter
+hello,5,True,False,h
+my,2,False,True,m
+fellow,6,True,False,f
+humans,6,True,False,h
+who,3,False,True,w
+appear,6,True,False,a
+to,2,False,True,t
+be,2,False,True,b
+not,3,False,True,n
+sick,4,False,True,s
